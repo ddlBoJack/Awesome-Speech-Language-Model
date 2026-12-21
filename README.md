@@ -57,6 +57,7 @@ Paper, Code and Resources for Speech Language Model and End2End Speech Dialogue 
 
 ### Benchmark
 - [VoiceBench: Benchmarking LLM-Based Voice Assistants](https://arxiv.org/abs/2410.17196) - `arXiv 2024`
+- [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) - `arXiv 2026`
 
 ## Full Duplex Modeling
 - [A Full-duplex Speech Dialogue Scheme Based On Large Language Models](https://arxiv.org/abs/2405.19487) - `NeurIPS 2024`
